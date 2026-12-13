@@ -1,0 +1,9 @@
+region = "us-east-1"
+project_name = "PT1-5-Enric"
+vpc_cidr = "10.0.0.0/16"
+instance_count = 1
+subnet_count = 2
+instance_type = "t3.micro"
+instance_ami = "ami-04b938437b69a2c9c"
+create_s3_bucket = true
+my_ip = "80.111.124.232/32"
