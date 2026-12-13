@@ -373,5 +373,3 @@ La infraestructura dispone de:
 - Un bucket S3 cuya creación puede controlarse mediante una variable.
 
 Además, hemos configurado outputs para consultar los identificadores y las direcciones IP de las instancias, así como el nombre del bucket S3 cuando se haya creado.
-
-De esta forma conseguimos automatizar el despliegue de nuestra infraestructura utilizando Terraform y mantener una configuración parametrizada, reutilizable y organizada.
