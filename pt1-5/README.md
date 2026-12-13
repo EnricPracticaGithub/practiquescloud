@@ -304,7 +304,7 @@ terraform output
 
 ![Terraform yes prompt](assets/pt-1-5_yes_prompt.png)
 
-## 8.2 Prompt del yes
+## 8.2 Resultado después del prompt
 
 ![Terraform apply results](assets/pt-1-5_after_prompt.png)
 
